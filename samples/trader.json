@@ -1,0 +1,37 @@
+{
+  "_sample_note": "Built from real records in the live public feed, generated_at 2026-11-29T18:22:02Z. Quotes trimmed for display.",
+  "slug": "mehdi-abbasi-ewp",
+  "name": "Mehdi_Abbasi_EWP",
+  "calls": 2,
+  "tickers": ["BTCUSD"],
+  "predictions": [
+    {
+      "prediction": "Bitcoin | Examining the Bearish Structure at a Smaller Degree",
+      "speaker": "Mehdi_Abbasi_EWP",
+      "sentiment": "Bearish",
+      "ticker": "BTCUSD",
+      "strategy": "Short",
+      "asset_class": "Crypto",
+      "date": "2026-11-29T17:25:51Z",
+      "source": "tradingview",
+      "url": "https://www.tradingview.com/chart/BTCUSD/tFgFb1kG-Bitcoin-Examining-the-Bearish-Structure-at-a-Smaller-Degree/",
+      "entry": null,
+      "target": null,
+      "stop": null
+    },
+    {
+      "prediction": "Bitcoin | Revisiting the Corrective Structure",
+      "speaker": "Mehdi_Abbasi_EWP",
+      "sentiment": "Bearish",
+      "ticker": "BTCUSD",
+      "strategy": "Short",
+      "asset_class": "Crypto",
+      "date": "2026-11-29T16:51:53Z",
+      "source": "tradingview",
+      "url": "https://www.tradingview.com/chart/BTCUSD/7nEpFPO0-Bitcoin-Revisiting-the-Corrective-Structure/",
+      "entry": null,
+      "target": null,
+      "stop": null
+    }
+  ]
+}
