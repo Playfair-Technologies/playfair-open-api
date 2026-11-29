@@ -1,10 +1,25 @@
-# 📈 Playfair Open API
+<p align="center">
+  <img src="assets/playfair-logo-black.png" width="300" alt="Playfair">
+</p>
 
-**Every market call, scored. The verified prediction record — open to everyone.** 🚀
+<h1 align="center">Playfair Open API</h1>
 
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
-[![Status](https://img.shields.io/badge/status-live-brightgreen)](https://www.playfairapp.com/markets)
-[![Playground](https://img.shields.io/badge/try%20it-live%20playground-orange)](https://www.playfairapp.com/developers)
+<p align="center"><strong>Every market call, scored. The verified prediction record — open to everyone.</strong> 🚀</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License"></a>
+  <a href="https://www.playfairapp.com/markets"><img src="https://img.shields.io/badge/status-live-brightgreen" alt="Status"></a>
+  <a href="https://www.playfairapp.com/developers"><img src="https://img.shields.io/badge/try%20it-live%20playground-orange" alt="Playground"></a>
+  <a href="https://github.com/Playfair-Technologies/playfair-open-api/wiki"><img src="https://img.shields.io/badge/docs-wiki-purple" alt="Wiki"></a>
+</p>
+
+<p align="center">
+  <a href="#-quickstart-30-seconds-no-signup-no-key">Quickstart</a> ·
+  <a href="#-endpoints">Endpoints</a> ·
+  <a href="https://github.com/Playfair-Technologies/playfair-open-api/wiki">Wiki</a> ·
+  <a href="#-contributing--yes-you-">Contributing</a> ·
+  <a href="#%EF%B8%8F-roadmap">Roadmap</a>
+</p>
 
 ---
 
@@ -52,7 +67,7 @@ Real response (trimmed — the live feed carries the full record):
 | `GET /v1/stocks/{ticker}` | Every call on one ticker, pinned on its chart 🎯 | [sample](samples/stock.json) |
 | `GET /v1/streaks` | Who's hot 🔥 and who's ice cold 🧊 right now | see the spec |
 
-Full spec: [`openapi.yaml`](openapi.yaml) 📜 · Field definitions: [`docs/data-dictionary.md`](docs/data-dictionary.md) 📖
+Full spec: [`openapi.yaml`](openapi.yaml) 📜 · Field definitions: [`docs/data-dictionary.md`](docs/data-dictionary.md) 📖 · Deep dives: [the Wiki](https://github.com/Playfair-Technologies/playfair-open-api/wiki) 📚
 
 > 🚧 **Status: v0.1.** The public feed above is live today. The hosted `/v1` endpoints roll out with the playground at [playfairapp.com/developers](https://www.playfairapp.com/developers) — the samples in this repo are real excerpts from the live feed, so the shapes you see are the shapes you get.
 
@@ -67,6 +82,7 @@ Full spec: [`openapi.yaml`](openapi.yaml) 📜 · Field definitions: [`docs/data
 - 🔑 [Authentication](docs/authentication.md)
 - 🚦 [Rate limits](docs/rate-limits.md)
 - 📖 [Data dictionary](docs/data-dictionary.md)
+- 📚 [Wiki — guides, scoring, endpoint deep dives](https://github.com/Playfair-Technologies/playfair-open-api/wiki)
 
 ## 🤝 Contributing — yes, you! 🎉
 
@@ -81,6 +97,7 @@ First PR? We'll walk you through it. Welcome aboard. 🙌
 ## 🗺️ Roadmap
 
 - ✅ Public feed live
+- ✅ v0.1.0 release
 - 🔜 Hosted `/v1` endpoints + playground
 - 🔜 Streaks + skills endpoints 🏆
 - 🔜 Historical record back to 2021 🕰️
@@ -95,5 +112,12 @@ Apache-2.0 — see [`LICENSE`](LICENSE). Use it, build on it, ship it. 🚢
 - 🌐 [playfairapp.com](https://www.playfairapp.com)
 - 📊 [People Markets — the live record](https://www.playfairapp.com/markets)
 - 🛠️ [Playground](https://www.playfairapp.com/developers)
+- 📚 [Wiki](https://github.com/Playfair-Technologies/playfair-open-api/wiki)
 
-*Predictions are everywhere. Track records are nowhere. Until now.* ✨
+---
+
+<p align="center">
+  <img src="assets/playfair-logo-black.png" width="140" alt="Playfair">
+</p>
+
+<p align="center"><em>Predictions are everywhere. Track records are nowhere. Until now.</em> ✨</p>
