@@ -7,7 +7,7 @@ Every field on a prediction record, in plain words. 😊
 | `prediction` | The call, as a headline ✍️ |
 | `quote` | What they actually said, verbatim 🗣️ |
 | `speaker` | Who made the call 🧑‍💼 |
-| `sentiment` | `Bullish` 🐂 or `Bearish` 🐻 |
+| `sentiment` | `LONG` 🐂 or `SHORT` 🐻 |
 | `company` | The company or asset name |
 | `ticker` | The market symbol, e.g. `NVDA` |
 | `strategy` | `Long` or `Short` |
