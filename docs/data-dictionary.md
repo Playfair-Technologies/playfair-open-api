@@ -10,7 +10,7 @@ Every field on a prediction record, in plain words. 😊
 | `sentiment` | `LONG` 🐂 or `SHORT` 🐻 |
 | `company` | The company or asset name |
 | `ticker` | The market symbol, e.g. `NVDA` |
-| `strategy` | `Long` or `Short` |
+| `strategy` | `Technical` or `Fundamental` |
 | `asset_class` | Stocks, Crypto, Forex, Commodities… |
 | `date` | When the call was made (UTC) 🕐 |
 | `source` | Where it was published — `tradingview`, `youtube`, `substack`, `twitter`… |
