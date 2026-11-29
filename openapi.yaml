@@ -1,0 +1,135 @@
+openapi: 3.0.3
+info:
+  title: Playfair Open API
+  description: The verified prediction record — every market call, scored against the tape. Read-only and open.
+  version: 0.1.0
+  license:
+    name: Apache-2.0
+    url: https://www.apache.org/licenses/LICENSE-2.0
+servers:
+  - url: https://api.playfairapp.com/v1
+    description: Hosted API (rolling out — v0.1 data is live today via the public feed at https://www.playfairapp.com/markets/data.json)
+paths:
+  /predictions:
+    get:
+      summary: Latest scored predictions
+      parameters:
+        - name: ticker
+          in: query
+          schema: { type: string }
+          description: Filter by ticker, e.g. NVDA
+        - name: sentiment
+          in: query
+          schema: { type: string, enum: [Bullish, Bearish] }
+        - name: limit
+          in: query
+          schema: { type: integer, default: 50, maximum: 500 }
+      responses:
+        '200':
+          description: A page of predictions
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  generated_at: { type: string, format: date-time }
+                  predictions:
+                    type: array
+                    items: { $ref: '#/components/schemas/Prediction' }
+  /traders/{slug}:
+    get:
+      summary: One predictor's record
+      parameters:
+        - name: slug
+          in: path
+          required: true
+          schema: { type: string }
+          description: URL name of the predictor, e.g. quoth-the-raven
+      responses:
+        '200':
+          description: The trader and their calls
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Trader' }
+        '404': { description: Trader not found }
+  /stocks/{ticker}:
+    get:
+      summary: Every call on one ticker
+      parameters:
+        - name: ticker
+          in: path
+          required: true
+          schema: { type: string }
+          description: e.g. NVDA
+      responses:
+        '200':
+          description: The ticker and its calls
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Stock' }
+        '404': { description: Ticker not found }
+  /streaks:
+    get:
+      summary: Current streak leaders — hot and cold
+      responses:
+        '200':
+          description: Streak boards
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  generated_at: { type: string, format: date-time }
+                  hot:
+                    type: array
+                    items: { $ref: '#/components/schemas/Streak' }
+                  cold:
+                    type: array
+                    items: { $ref: '#/components/schemas/Streak' }
+components:
+  schemas:
+    Prediction:
+      type: object
+      properties:
+        prediction: { type: string, description: The call, as a headline }
+        quote: { type: string, description: What they said, verbatim }
+        speaker: { type: string, description: Who made the call }
+        sentiment: { type: string, enum: [Bullish, Bearish] }
+        company: { type: string }
+        ticker: { type: string }
+        strategy: { type: string, enum: [Long, Short] }
+        asset_class: { type: string, example: Stocks }
+        date: { type: string, format: date-time, description: When the call was made }
+        source: { type: string, example: tradingview }
+        url: { type: string, format: uri, description: The original post }
+        entry: { type: number, nullable: true, description: Price at the call (null until priced) }
+        target: { type: number, nullable: true }
+        stop: { type: number, nullable: true }
+    Trader:
+      type: object
+      properties:
+        slug: { type: string }
+        name: { type: string }
+        calls: { type: integer }
+        tickers:
+          type: array
+          items: { type: string }
+        predictions:
+          type: array
+          items: { $ref: '#/components/schemas/Prediction' }
+    Stock:
+      type: object
+      properties:
+        ticker: { type: string }
+        company: { type: string }
+        calls: { type: integer }
+        predictions:
+          type: array
+          items: { $ref: '#/components/schemas/Prediction' }
+    Streak:
+      type: object
+      properties:
+        speaker: { type: string }
+        streak: { type: integer, description: Consecutive correct calls (hot) or wrong calls (cold) }
+        head_ticker: { type: string }
+        head_date: { type: string, format: date-time }
