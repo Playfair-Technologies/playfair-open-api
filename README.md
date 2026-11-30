@@ -126,4 +126,4 @@ Apache-2.0 — see [`LICENSE`](LICENSE). Use it, build on it, ship it. 🚢
   <img src="assets/playfair-logo-black.png" width="140" alt="Playfair">
 </p>
 
-<p align="center"><em>Every call, scored. Track records by Playfair.</em> ✨</p>
+<p align="center"><em>Every opinion, scored. Track records by Playfair.</em> ✨</p>
