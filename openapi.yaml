@@ -100,13 +100,13 @@ components:
         strategy: { type: string, enum: [Long, Short] }
         asset_class: { type: string, example: Stocks }
         date: { type: string, format: date-time, description: When the call was made }
-        source: { type: string, example: tradingview }
-        url: { type: string, format: uri, description: The original post }
+        source: { type: string, example: Playfair History, description: Always 'Playfair History' — the public record never labels where a call was first published }
         entry: { type: number, nullable: true, description: Price at the call (null until priced) }
         target: { type: number, nullable: true }
         stop: { type: number, nullable: true }
     Trader:
       type: object
+      description: One person, one record — all of a person's calls merged into a single Playfair record. Origins are never labelled in the public data.
       properties:
         slug: { type: string }
         name: { type: string }
