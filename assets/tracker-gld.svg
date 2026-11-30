@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" width="880" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Playfair GLD tracker">
+  <rect x="1" y="1" width="878" height="328" rx="18" fill="#ffffff" stroke="#e2e7ee" stroke-width="2"/>
+  <rect x="28" y="24" width="34" height="34" rx="9" fill="#000000"/>
+  <text x="45" y="49" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle">P</text>
+  <text x="74" y="42" font-size="19" font-weight="800" fill="#14202e" letter-spacing="0.5">PLAYFAIR</text>
+  <text x="74" y="60" font-size="10" font-weight="700" fill="#7a8798" letter-spacing="2.5">GLD TRACKER</text>
+  <circle cx="664" cy="38" r="5" fill="#1db954">
+    <animate attributeName="opacity" dur="1.6s" repeatCount="indefinite" values="1;0.25;1"/>
+  </circle>
+  <text x="676" y="43" font-size="11" font-weight="800" fill="#13713a" letter-spacing="1.5">LIVE FEED</text>
+  <text x="852" y="43" font-size="11" fill="#7a8798" text-anchor="end">Nov 29, 2026</text>
+  <path d="M36.0,238 L36.0,111.3 L46.1,99.9 L56.2,104.6 L66.3,100.2 L76.4,106.2 L86.5,107.6 L96.6,101.3 L106.7,116.0 L116.7,109.7 L126.8,96.0 L136.9,101.6 L147.0,102.7 L157.1,115.8 L167.2,100.3 L177.3,101.9 L187.4,107.3 L197.5,111.9 L207.6,109.0 L217.7,131.9 L227.8,137.4 L237.9,134.6 L248.0,124.3 L258.0,121.5 L268.1,132.8 L278.2,162.3 L288.3,148.8 L298.4,154.3 L308.5,123.8 L318.6,116.9 L328.7,123.8 L338.8,107.6 L348.9,131.0 L359.0,140.7 L369.1,164.3 L379.2,163.0 L389.3,168.8 L399.3,169.9 L409.4,195.8 L419.5,209.7 L429.6,238.0 L439.7,214.6 L449.8,232.1 L459.9,227.5 L470.0,211.5 L470.0,238 Z" fill="#13713a" opacity="0.07"/>
+  <path id="linegld" d="M36.0,111.3 L46.1,99.9 L56.2,104.6 L66.3,100.2 L76.4,106.2 L86.5,107.6 L96.6,101.3 L106.7,116.0 L116.7,109.7 L126.8,96.0 L136.9,101.6 L147.0,102.7 L157.1,115.8 L167.2,100.3 L177.3,101.9 L187.4,107.3 L197.5,111.9 L207.6,109.0 L217.7,131.9 L227.8,137.4 L237.9,134.6 L248.0,124.3 L258.0,121.5 L268.1,132.8 L278.2,162.3 L288.3,148.8 L298.4,154.3 L308.5,123.8 L318.6,116.9 L328.7,123.8 L338.8,107.6 L348.9,131.0 L359.0,140.7 L369.1,164.3 L379.2,163.0 L389.3,168.8 L399.3,169.9 L409.4,195.8 L419.5,209.7 L429.6,238.0 L439.7,214.6 L449.8,232.1 L459.9,227.5 L470.0,211.5" fill="none" stroke="#14202e" stroke-width="2.5" stroke-linejoin="round"
+        pathLength="100" stroke-dasharray="100" stroke-dashoffset="100">
+    <animate attributeName="stroke-dashoffset" dur="15s" repeatCount="indefinite"
+      values="100;0;0" keyTimes="0;0.35;1"/>
+  </path>
+  <circle cx="379.2" cy="163.0" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/><circle cx="369.1" cy="164.3" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/><circle cx="359.0" cy="140.7" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/><circle cx="359.0" cy="140.7" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/><circle cx="359.0" cy="140.7" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/>
+  <circle r="5" fill="#14202e" stroke="#ffffff" stroke-width="2">
+    <animateMotion dur="15s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.35;1" calcMode="linear">
+      <mpath href="#linegld"/>
+    </animateMotion>
+  </circle>
+  <text x="36" y="82" font-size="13" font-weight="800" fill="#14202e">GLD</text>
+  <text x="68" y="82" font-size="12" fill="#43536a">$377.91 &#8594; $334.40</text>
+  <text x="174" y="82" font-size="12" font-weight="800" fill="#a02c2c">-11.5% across the window</text>
+  <text x="500" y="82" font-size="11" font-weight="800" fill="#7a8798" letter-spacing="1.5">OUR CALLS &#183; SCORED</text>
+  
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.04;0.07;0.93;1"/>
+    <rect x="500" y="87" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="109" font-size="12.5" font-weight="700" fill="#14202e">Anna Reitman</text>
+    <rect x="676" y="95" width="46" height="17" rx="8.5" fill="#e5f6ec"/>
+    <text x="699" y="108" font-size="9.5" font-weight="800" fill="#13713a" text-anchor="middle">LONG</text>
+    <text x="782" y="109" font-size="12" font-weight="700" fill="#a02c2c" text-anchor="end">-9.2%</text>
+    <text x="792" y="109" font-size="11.5" font-weight="800" fill="#a02c2c">&#10007; MISS</text>
+    <text x="514" y="132" font-size="9.5" fill="#98a5b5">called Nov 13 &#183; 5-day move</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.11;0.14;0.93;1"/>
+    <rect x="500" y="127" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="149" font-size="12.5" font-weight="700" fill="#14202e">Russell Clark</text>
+    <rect x="676" y="135" width="46" height="17" rx="8.5" fill="#fdeaea"/>
+    <text x="699" y="148" font-size="9.5" font-weight="800" fill="#a02c2c" text-anchor="middle">SHORT</text>
+    <text x="782" y="149" font-size="12" font-weight="700" fill="#13713a" text-anchor="end">-5.5%</text>
+    <text x="792" y="149" font-size="11.5" font-weight="800" fill="#13713a">&#10003; HIT</text>
+    <text x="514" y="172" font-size="9.5" fill="#98a5b5">called Nov 12 &#183; 5-day move</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.18;0.21;0.93;1"/>
+    <rect x="500" y="167" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="189" font-size="12.5" font-weight="700" fill="#14202e">Metals and Miners</text>
+    <rect x="676" y="175" width="46" height="17" rx="8.5" fill="#e5f6ec"/>
+    <text x="699" y="188" font-size="9.5" font-weight="800" fill="#13713a" text-anchor="middle">LONG</text>
+    <text x="782" y="189" font-size="12" font-weight="700" fill="#a02c2c" text-anchor="end">-6.6%</text>
+    <text x="792" y="189" font-size="11.5" font-weight="800" fill="#a02c2c">&#10007; MISS</text>
+    <text x="514" y="212" font-size="9.5" fill="#98a5b5">called Nov 11 &#183; 5-day move</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.25;0.28;0.93;1"/>
+    <rect x="500" y="207" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="229" font-size="12.5" font-weight="700" fill="#14202e">GoldFix</text>
+    <rect x="676" y="215" width="46" height="17" rx="8.5" fill="#fdeaea"/>
+    <text x="699" y="228" font-size="9.5" font-weight="800" fill="#a02c2c" text-anchor="middle">SHORT</text>
+    <text x="782" y="229" font-size="12" font-weight="700" fill="#13713a" text-anchor="end">-6.6%</text>
+    <text x="792" y="229" font-size="11.5" font-weight="800" fill="#13713a">&#10003; HIT</text>
+    <text x="514" y="252" font-size="9.5" fill="#98a5b5">called Nov 11 &#183; 5-day move</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.32;0.35;0.93;1"/>
+    <rect x="500" y="247" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="269" font-size="12.5" font-weight="700" fill="#14202e">Tom Holl</text>
+    <rect x="676" y="255" width="46" height="17" rx="8.5" fill="#e5f6ec"/>
+    <text x="699" y="268" font-size="9.5" font-weight="800" fill="#13713a" text-anchor="middle">LONG</text>
+    <text x="782" y="269" font-size="12" font-weight="700" fill="#a02c2c" text-anchor="end">-6.6%</text>
+    <text x="792" y="269" font-size="11.5" font-weight="800" fill="#a02c2c">&#10007; MISS</text>
+    <text x="514" y="292" font-size="9.5" fill="#98a5b5">called Nov 11 &#183; 5-day move</text>
+  </g>
+  <line x1="28" y1="288" x2="852" y2="288" stroke="#eef1f5" stroke-width="2"/>
+  <text x="28" y="312" font-size="12.5" fill="#43536a"><tspan font-weight="800" fill="#14202e">10 calls tracked on GLD</tspan> &#183; gold dots are the calls on the chart &#183; scored at &#8805;5% in the called direction within 5 days</text>
+</svg>

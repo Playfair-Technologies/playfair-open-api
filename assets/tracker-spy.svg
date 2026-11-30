@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" width="880" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Playfair SPY tracker">
+  <rect x="1" y="1" width="878" height="328" rx="18" fill="#ffffff" stroke="#e2e7ee" stroke-width="2"/>
+  <rect x="28" y="24" width="34" height="34" rx="9" fill="#000000"/>
+  <text x="45" y="49" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle">P</text>
+  <text x="74" y="42" font-size="19" font-weight="800" fill="#14202e" letter-spacing="0.5">PLAYFAIR</text>
+  <text x="74" y="60" font-size="10" font-weight="700" fill="#7a8798" letter-spacing="2.5">SPY TRACKER</text>
+  <circle cx="664" cy="38" r="5" fill="#1db954">
+    <animate attributeName="opacity" dur="1.6s" repeatCount="indefinite" values="1;0.25;1"/>
+  </circle>
+  <text x="676" y="43" font-size="11" font-weight="800" fill="#13713a" letter-spacing="1.5">LIVE FEED</text>
+  <text x="852" y="43" font-size="11" fill="#7a8798" text-anchor="end">Nov 29, 2026</text>
+  <path d="M36.0,238 L36.0,105.1 L45.2,113.9 L54.5,114.9 L63.7,108.3 L72.9,117.4 L82.2,119.7 L91.4,122.2 L100.6,120.0 L109.9,111.0 L119.1,102.8 L128.3,96.0 L137.6,99.0 L146.8,104.2 L156.0,96.8 L165.3,97.6 L174.5,97.7 L183.7,111.1 L193.0,107.6 L202.2,121.2 L211.4,116.1 L220.7,112.0 L229.9,105.5 L239.1,120.1 L248.4,126.4 L257.6,117.8 L266.9,111.0 L276.1,106.8 L285.3,111.5 L294.6,133.2 L303.8,138.9 L313.0,135.3 L322.3,115.5 L331.5,169.3 L340.7,165.7 L350.0,138.0 L359.2,142.4 L368.4,126.7 L377.7,130.9 L386.9,135.3 L396.1,158.3 L405.4,170.2 L414.6,173.8 L423.8,196.6 L433.1,238.0 L442.3,186.3 L451.5,191.9 L460.8,195.2 L470.0,176.7 L470.0,238 Z" fill="#13713a" opacity="0.07"/>
+  <path id="linespy" d="M36.0,105.1 L45.2,113.9 L54.5,114.9 L63.7,108.3 L72.9,117.4 L82.2,119.7 L91.4,122.2 L100.6,120.0 L109.9,111.0 L119.1,102.8 L128.3,96.0 L137.6,99.0 L146.8,104.2 L156.0,96.8 L165.3,97.6 L174.5,97.7 L183.7,111.1 L193.0,107.6 L202.2,121.2 L211.4,116.1 L220.7,112.0 L229.9,105.5 L239.1,120.1 L248.4,126.4 L257.6,117.8 L266.9,111.0 L276.1,106.8 L285.3,111.5 L294.6,133.2 L303.8,138.9 L313.0,135.3 L322.3,115.5 L331.5,169.3 L340.7,165.7 L350.0,138.0 L359.2,142.4 L368.4,126.7 L377.7,130.9 L386.9,135.3 L396.1,158.3 L405.4,170.2 L414.6,173.8 L423.8,196.6 L433.1,238.0 L442.3,186.3 L451.5,191.9 L460.8,195.2 L470.0,176.7" fill="none" stroke="#14202e" stroke-width="2.5" stroke-linejoin="round"
+        pathLength="100" stroke-dasharray="100" stroke-dashoffset="100">
+    <animate attributeName="stroke-dashoffset" dur="15s" repeatCount="indefinite"
+      values="100;0;0" keyTimes="0;0.35;1"/>
+  </path>
+  <circle cx="377.7" cy="130.9" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/><circle cx="359.2" cy="142.4" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/><circle cx="322.3" cy="115.5" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/><circle cx="36.0" cy="105.1" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/><circle cx="36.0" cy="105.1" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/>
+  <circle r="5" fill="#14202e" stroke="#ffffff" stroke-width="2">
+    <animateMotion dur="15s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.35;1" calcMode="linear">
+      <mpath href="#linespy"/>
+    </animateMotion>
+  </circle>
+  <text x="36" y="82" font-size="13" font-weight="800" fill="#14202e">SPY</text>
+  <text x="68" y="82" font-size="12" fill="#43536a">$773.38 &#8594; $728.32</text>
+  <text x="174" y="82" font-size="12" font-weight="800" fill="#a02c2c">-5.8% across the window</text>
+  <text x="500" y="82" font-size="11" font-weight="800" fill="#7a8798" letter-spacing="1.5">OUR CALLS &#183; SCORED</text>
+  
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.04;0.07;0.93;1"/>
+    <rect x="500" y="87" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="109" font-size="12.5" font-weight="700" fill="#14202e">Geiger Capital</text>
+    <rect x="676" y="95" width="46" height="17" rx="8.5" fill="#fdeaea"/>
+    <text x="699" y="108" font-size="9.5" font-weight="800" fill="#a02c2c" text-anchor="middle">SHORT</text>
+    <text x="782" y="109" font-size="12" font-weight="700" fill="#13713a" text-anchor="end">-5.5%</text>
+    <text x="792" y="109" font-size="11.5" font-weight="800" fill="#13713a">&#10003; HIT</text>
+    <text x="514" y="132" font-size="9.5" fill="#98a5b5">called Nov 12 &#183; 5-day move</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.11;0.14;0.93;1"/>
+    <rect x="500" y="127" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="149" font-size="12.5" font-weight="700" fill="#14202e">Molly Schwartz</text>
+    <rect x="676" y="135" width="46" height="17" rx="8.5" fill="#fdeaea"/>
+    <text x="699" y="148" font-size="9.5" font-weight="800" fill="#a02c2c" text-anchor="middle">SHORT</text>
+    <text x="782" y="149" font-size="12" font-weight="700" fill="#7a8798" text-anchor="end">-2.3%</text>
+    <text x="792" y="149" font-size="11.5" font-weight="800" fill="#7a8798">&#183; INSIDE 5%</text>
+    <text x="514" y="172" font-size="9.5" fill="#98a5b5">called Nov 10 &#183; 5-day move</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.18;0.21;0.93;1"/>
+    <rect x="500" y="167" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="189" font-size="12.5" font-weight="700" fill="#14202e">Henry Zhang</text>
+    <rect x="676" y="175" width="46" height="17" rx="8.5" fill="#fdeaea"/>
+    <text x="699" y="188" font-size="9.5" font-weight="800" fill="#a02c2c" text-anchor="middle">SHORT</text>
+    <text x="782" y="189" font-size="12" font-weight="700" fill="#7a8798" text-anchor="end">-0.9%</text>
+    <text x="792" y="189" font-size="11.5" font-weight="800" fill="#7a8798">&#183; INSIDE 5%</text>
+    <text x="514" y="212" font-size="9.5" fill="#98a5b5">called Nov 4 &#183; 5-day move</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.25;0.28;0.93;1"/>
+    <rect x="500" y="207" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="229" font-size="12.5" font-weight="700" fill="#14202e">Seth Freudberg, proprietar</text>
+    <rect x="676" y="215" width="46" height="17" rx="8.5" fill="#e5f6ec"/>
+    <text x="699" y="228" font-size="9.5" font-weight="800" fill="#13713a" text-anchor="middle">LONG</text>
+    <text x="782" y="229" font-size="12" font-weight="700" fill="#7a8798" text-anchor="end">+4.2%</text>
+    <text x="792" y="229" font-size="11.5" font-weight="800" fill="#7a8798">&#183; INSIDE 5%</text>
+    <text x="514" y="252" font-size="9.5" fill="#98a5b5">called Aug 8 &#183; 5-day move</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.32;0.35;0.93;1"/>
+    <rect x="500" y="247" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="269" font-size="12.5" font-weight="700" fill="#14202e">Unknown day trader and cha</text>
+    <rect x="676" y="255" width="46" height="17" rx="8.5" fill="#e5f6ec"/>
+    <text x="699" y="268" font-size="9.5" font-weight="800" fill="#13713a" text-anchor="middle">LONG</text>
+    <text x="782" y="269" font-size="12" font-weight="700" fill="#7a8798" text-anchor="end">-1.4%</text>
+    <text x="792" y="269" font-size="11.5" font-weight="800" fill="#7a8798">&#183; INSIDE 5%</text>
+    <text x="514" y="292" font-size="9.5" fill="#98a5b5">called Feb 11 &#183; 5-day move</text>
+  </g>
+  <line x1="28" y1="288" x2="852" y2="288" stroke="#eef1f5" stroke-width="2"/>
+  <text x="28" y="312" font-size="12.5" fill="#43536a"><tspan font-weight="800" fill="#14202e">6 calls tracked on SPY</tspan> &#183; gold dots are the calls on the chart &#183; scored at &#8805;5% in the called direction within 5 days</text>
+</svg>

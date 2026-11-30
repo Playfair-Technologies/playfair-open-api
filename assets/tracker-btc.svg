@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" width="880" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Playfair BTC tracker">
+  <rect x="1" y="1" width="878" height="328" rx="18" fill="#ffffff" stroke="#e2e7ee" stroke-width="2"/>
+  <rect x="28" y="24" width="34" height="34" rx="9" fill="#000000"/>
+  <text x="45" y="49" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle">P</text>
+  <text x="74" y="42" font-size="19" font-weight="800" fill="#14202e" letter-spacing="0.5">PLAYFAIR</text>
+  <text x="74" y="60" font-size="10" font-weight="700" fill="#7a8798" letter-spacing="2.5">BTC TRACKER</text>
+  <circle cx="664" cy="38" r="5" fill="#1db954">
+    <animate attributeName="opacity" dur="1.6s" repeatCount="indefinite" values="1;0.25;1"/>
+  </circle>
+  <text x="676" y="43" font-size="11" font-weight="800" fill="#13713a" letter-spacing="1.5">LIVE FEED</text>
+  <text x="852" y="43" font-size="11" fill="#7a8798" text-anchor="end">Nov 29, 2026</text>
+  <path d="M36.0,238 L36.0,110.1 L45.9,110.8 L55.7,107.2 L65.6,108.2 L75.5,102.0 L85.3,96.0 L95.2,111.2 L105.0,112.5 L114.9,114.1 L124.8,118.5 L134.6,118.6 L144.5,114.1 L154.4,111.5 L164.2,131.1 L174.1,134.4 L184.0,133.0 L193.8,128.5 L203.7,137.3 L213.5,133.5 L223.4,116.3 L233.3,141.4 L243.1,142.5 L253.0,142.5 L262.9,149.1 L272.7,145.5 L282.6,154.0 L292.5,152.6 L302.3,167.4 L312.2,184.8 L322.0,208.0 L331.9,201.4 L341.8,203.9 L351.6,203.7 L361.5,214.4 L371.4,220.5 L381.2,238.0 L391.1,230.7 L401.0,224.7 L410.8,224.4 L420.7,232.7 L430.5,229.1 L440.4,228.4 L450.3,232.0 L460.1,235.1 L470.0,229.4 L470.0,238 Z" fill="#13713a" opacity="0.07"/>
+  <path id="linebtc" d="M36.0,110.1 L45.9,110.8 L55.7,107.2 L65.6,108.2 L75.5,102.0 L85.3,96.0 L95.2,111.2 L105.0,112.5 L114.9,114.1 L124.8,118.5 L134.6,118.6 L144.5,114.1 L154.4,111.5 L164.2,131.1 L174.1,134.4 L184.0,133.0 L193.8,128.5 L203.7,137.3 L213.5,133.5 L223.4,116.3 L233.3,141.4 L243.1,142.5 L253.0,142.5 L262.9,149.1 L272.7,145.5 L282.6,154.0 L292.5,152.6 L302.3,167.4 L312.2,184.8 L322.0,208.0 L331.9,201.4 L341.8,203.9 L351.6,203.7 L361.5,214.4 L371.4,220.5 L381.2,238.0 L391.1,230.7 L401.0,224.7 L410.8,224.4 L420.7,232.7 L430.5,229.1 L440.4,228.4 L450.3,232.0 L460.1,235.1 L470.0,229.4" fill="none" stroke="#14202e" stroke-width="2.5" stroke-linejoin="round"
+        pathLength="100" stroke-dasharray="100" stroke-dashoffset="100">
+    <animate attributeName="stroke-dashoffset" dur="15s" repeatCount="indefinite"
+      values="100;0;0" keyTimes="0;0.35;1"/>
+  </path>
+  <circle cx="312.2" cy="184.8" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/><circle cx="253.0" cy="142.5" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/><circle cx="36.0" cy="110.1" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/><circle cx="361.5" cy="214.4" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/><circle cx="36.0" cy="110.1" r="4" fill="#96660a" stroke="#fff" stroke-width="1.5"/>
+  <circle r="5" fill="#14202e" stroke="#ffffff" stroke-width="2">
+    <animateMotion dur="15s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.35;1" calcMode="linear">
+      <mpath href="#linebtc"/>
+    </animateMotion>
+  </circle>
+  <text x="36" y="82" font-size="13" font-weight="800" fill="#14202e">BTC</text>
+  <text x="68" y="82" font-size="12" fill="#43536a">$81,500.80 &#8594; $60,317.19</text>
+  <text x="174" y="82" font-size="12" font-weight="800" fill="#a02c2c">-26.0% across the window</text>
+  <text x="500" y="82" font-size="11" font-weight="800" fill="#7a8798" letter-spacing="1.5">OUR CALLS &#183; SCORED</text>
+  
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.04;0.07;0.93;1"/>
+    <rect x="500" y="87" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="109" font-size="12.5" font-weight="700" fill="#14202e">Quoth the Raven</text>
+    <rect x="676" y="95" width="46" height="17" rx="8.5" fill="#fdeaea"/>
+    <text x="699" y="108" font-size="9.5" font-weight="800" fill="#a02c2c" text-anchor="middle">SHORT</text>
+    <text x="782" y="109" font-size="12" font-weight="700" fill="#13713a" text-anchor="end">-7.7%</text>
+    <text x="792" y="109" font-size="11.5" font-weight="800" fill="#13713a">&#10003; HIT</text>
+    <text x="514" y="132" font-size="9.5" fill="#98a5b5">called Nov 13 &#183; 5-day move</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.11;0.14;0.93;1"/>
+    <rect x="500" y="127" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="149" font-size="12.5" font-weight="700" fill="#14202e">Michael Howell</text>
+    <rect x="676" y="135" width="46" height="17" rx="8.5" fill="#e5f6ec"/>
+    <text x="699" y="148" font-size="9.5" font-weight="800" fill="#13713a" text-anchor="middle">LONG</text>
+    <text x="782" y="149" font-size="12" font-weight="700" fill="#a02c2c" text-anchor="end">-5.8%</text>
+    <text x="792" y="149" font-size="11.5" font-weight="800" fill="#a02c2c">&#10007; MISS</text>
+    <text x="514" y="172" font-size="9.5" fill="#98a5b5">called Nov 7 &#183; 5-day move</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.18;0.21;0.93;1"/>
+    <rect x="500" y="167" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="189" font-size="12.5" font-weight="700" fill="#14202e">Tony Edward, host of the T</text>
+    <rect x="676" y="175" width="46" height="17" rx="8.5" fill="#e5f6ec"/>
+    <text x="699" y="188" font-size="9.5" font-weight="800" fill="#13713a" text-anchor="middle">LONG</text>
+    <text x="782" y="189" font-size="12" font-weight="700" fill="#a02c2c" text-anchor="end">-8.2%</text>
+    <text x="792" y="189" font-size="11.5" font-weight="800" fill="#a02c2c">&#10007; MISS</text>
+    <text x="514" y="212" font-size="9.5" fill="#98a5b5">called Apr 1 &#183; 5-day move</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.25;0.28;0.93;1"/>
+    <rect x="500" y="207" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="229" font-size="12.5" font-weight="700" fill="#14202e">Gary Cardone</text>
+    <rect x="676" y="215" width="46" height="17" rx="8.5" fill="#fdeaea"/>
+    <text x="699" y="228" font-size="9.5" font-weight="800" fill="#a02c2c" text-anchor="middle">SHORT</text>
+    <text x="782" y="229" font-size="12" font-weight="700" fill="#7a8798" text-anchor="end">-2.8%</text>
+    <text x="792" y="229" font-size="11.5" font-weight="800" fill="#7a8798">&#183; INSIDE 5%</text>
+    <text x="514" y="252" font-size="9.5" fill="#98a5b5">called Nov 18 &#183; 5-day move</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite"
+      values="0;0;1;1;0" keyTimes="0;0.32;0.35;0.93;1"/>
+    <rect x="500" y="247" width="344" height="34" rx="9" fill="#f6f7f9"/>
+    <text x="514" y="269" font-size="12.5" font-weight="700" fill="#14202e">Pete Rizzo, Bitcoin histor</text>
+    <rect x="676" y="255" width="46" height="17" rx="8.5" fill="#fdeaea"/>
+    <text x="699" y="268" font-size="9.5" font-weight="800" fill="#a02c2c" text-anchor="middle">SHORT</text>
+    <text x="782" y="269" font-size="12" font-weight="700" fill="#7a8798" text-anchor="end">-1.8%</text>
+    <text x="792" y="269" font-size="11.5" font-weight="800" fill="#7a8798">&#183; INSIDE 5%</text>
+    <text x="514" y="292" font-size="9.5" fill="#98a5b5">called Mar 14 &#183; 5-day move</text>
+  </g>
+  <line x1="28" y1="288" x2="852" y2="288" stroke="#eef1f5" stroke-width="2"/>
+  <text x="28" y="312" font-size="12.5" fill="#43536a"><tspan font-weight="800" fill="#14202e">16 calls tracked on BTC</tspan> &#183; gold dots are the calls on the chart &#183; scored at &#8805;5% in the called direction within 5 days</text>
+</svg>
