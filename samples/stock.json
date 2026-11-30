@@ -10,8 +10,8 @@
       "sentiment": "Bearish",
       "strategy": "Short",
       "date": "2026-11-29T17:25:51Z",
-      "source": "tradingview",
-      "url": "https://www.tradingview.com/chart/BTCUSD/tFgFb1kG-Bitcoin-Examining-the-Bearish-Structure-at-a-Smaller-Degree/",
+      "source": "Playfair-History",
+      "url": "https://www.playfairapp.com/markets",
       "entry": null
     },
     {
@@ -20,8 +20,8 @@
       "sentiment": "Bearish",
       "strategy": "Short",
       "date": "2026-11-29T17:22:00Z",
-      "source": "tradingview",
-      "url": "https://www.tradingview.com/chart/BTCUSD/rgme2qnD-Bearish-Rejection-From-Premium-And-Supporting-FVG-Toward-LTF-FVG/",
+      "source": "Playfair-History",
+      "url": "https://www.playfairapp.com/markets",
       "entry": null
     },
     {
@@ -30,8 +30,8 @@
       "sentiment": "Bearish",
       "strategy": "Short",
       "date": "2026-11-29T16:51:53Z",
-      "source": "tradingview",
-      "url": "https://www.tradingview.com/chart/BTCUSD/7nEpFPO0-Bitcoin-Revisiting-the-Corrective-Structure/",
+      "source": "Playfair-History",
+      "url": "https://www.playfairapp.com/markets",
       "entry": null
     },
     {
@@ -40,8 +40,8 @@
       "sentiment": "Bearish",
       "strategy": "Short",
       "date": "2026-11-29T16:11:49Z",
-      "source": "tradingview",
-      "url": "https://www.tradingview.com/chart/BTCUSD/POLBjxDT-Bitcoin/",
+      "source": "Playfair-History",
+      "url": "https://www.playfairapp.com/markets",
       "entry": null
     }
   ]
