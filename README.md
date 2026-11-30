@@ -56,8 +56,8 @@ Real response (trimmed — the live feed carries the full record):
       "strategy": "Long",
       "asset_class": "Stocks",
       "date": "2026-11-29T18:06:07Z",
-      "source": "tradingview",
-      "url": "https://www.tradingview.com/chart/COST/ND6lTvS5-Costco-wins-back-its-30-dividend-in-3-days-record-at-1-123/"
+      "source": "PlayfairHistory",
+      "url": "https://www.playfairapp.com/markets"
     }
   ]
 }
