@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/Playfair-Technologies/playfair-open-api/main/assets/calls-tape.svg" width="880" alt="Latest scored calls">
+</p>
+
+<p align="center">
   <img src="assets/playfair-logo-black.png" width="300" alt="Playfair">
 </p>
 
@@ -56,12 +60,34 @@ Real response (trimmed — the live feed carries the full record):
       "strategy": "Long",
       "asset_class": "Stocks",
       "date": "2026-11-29T18:06:07Z",
-      "source": "Playfair-History",
-      "url": "https://www.playfairapp.com/markets"
+      "source": "Playfair History"
     }
   ]
 }
 ```
+
+## 📊 The record, by the numbers
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Playfair-Technologies/playfair-open-api/main/assets/stats-strip.svg" width="880" alt="Playfair record by the numbers">
+</p>
+
+## 🎴 Live cards — one stock, every call, scored
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Playfair-Technologies/playfair-open-api/main/assets/tracker-nvda.svg" width="430" alt="NVDA — every call, scored">
+  <img src="https://raw.githubusercontent.com/Playfair-Technologies/playfair-open-api/main/assets/tracker-gld.svg" width="430" alt="GLD — every call, scored">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Playfair-Technologies/playfair-open-api/main/assets/tracker-btc.svg" width="430" alt="BTC — every call, scored">
+  <img src="https://raw.githubusercontent.com/Playfair-Technologies/playfair-open-api/main/assets/tracker-spy.svg" width="430" alt="SPY — every call, scored">
+</p>
+
+## 🎯 How scoring works
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Playfair-Technologies/playfair-open-api/main/assets/scoring-explainer.svg" width="880" alt="How a call is scored — the 5 percent bar">
+</p>
 
 ## 🔌 Endpoints
 
@@ -126,4 +152,4 @@ Apache-2.0 — see [`LICENSE`](LICENSE). Use it, build on it, ship it. 🚢
   <img src="assets/playfair-logo-black.png" width="140" alt="Playfair">
 </p>
 
-<p align="center"><em>Every opinion, scored. Track records by Playfair.</em> ✨</p>
+<p align="center"><em>Every call, scored. Track records by Playfair.</em> ✨</p>
