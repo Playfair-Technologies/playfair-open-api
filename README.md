@@ -56,7 +56,7 @@ Real response (trimmed — the live feed carries the full record):
       "strategy": "Long",
       "asset_class": "Stocks",
       "date": "2026-11-29T18:06:07Z",
-      "source": "PlayfairHistory",
+      "source": "Playfair-History",
       "url": "https://www.playfairapp.com/markets"
     }
   ]
