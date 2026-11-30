@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://raw.githubusercontent.com/Playfair-Technologies/playfair-open-api/main/assets/prediction-tracker.svg" width="860" alt="Playfair prediction tracker — live scored calls">
+</p>
+
+<p align="center">
   <img src="assets/playfair-logo-black.png" width="300" alt="Playfair">
 </p>
 
@@ -18,7 +22,8 @@
   <a href="#-endpoints">Endpoints</a> ·
   <a href="https://github.com/Playfair-Technologies/playfair-open-api/wiki">Wiki</a> ·
   <a href="#-contributing--yes-you-">Contributing</a> ·
-  <a href="#%EF%B8%8F-roadmap">Roadmap</a>
+  <a href="#%EF%B8%8F-roadmap">Roadmap</a> ·
+  <a href="https://playfairapp.com/markets/estate_map_public_20261129.html">Data map</a>
 </p>
 
 ---
@@ -113,6 +118,7 @@ Apache-2.0 — see [`LICENSE`](LICENSE). Use it, build on it, ship it. 🚢
 - 📊 [People Markets — the live record](https://www.playfairapp.com/markets)
 - 🛠️ [Playground](https://www.playfairapp.com/developers)
 - 📚 [Wiki](https://github.com/Playfair-Technologies/playfair-open-api/wiki)
+- 🗺️ [Data map — what's inside Playfair](https://playfairapp.com/markets/estate_map_public_20261129.html)
 
 ---
 
@@ -120,4 +126,4 @@ Apache-2.0 — see [`LICENSE`](LICENSE). Use it, build on it, ship it. 🚢
   <img src="assets/playfair-logo-black.png" width="140" alt="Playfair">
 </p>
 
-<p align="center"><em>Predictions are everywhere. Track records are nowhere. Until now.</em> ✨</p>
+<p align="center"><em>Every call, scored. Track records by Playfair.</em> ✨</p>
