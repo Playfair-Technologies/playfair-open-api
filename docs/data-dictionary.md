@@ -13,7 +13,7 @@ Every field on a prediction record, in plain words. 😊
 | `strategy` | `Technical` or `Fundamental` |
 | `asset_class` | Stocks, Crypto, Forex, Commodities… |
 | `date` | When the call was made (UTC) 🕐 |
-| `source` | Where it was published — `tradingview`, `youtube`, `substack`, `twitter`… |
+| `source` | One person, One Record — Origin labels available on request `tradingview`, `youtube`, `substack`, `arizent`… |
 | `url` | Link to the original post 🔗 |
 | `thumb` | The original post's image |
 | `entry` | Price at the moment of the call (first close on/after the call date). `null` until priced ⏳ |
