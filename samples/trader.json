@@ -13,8 +13,8 @@
       "strategy": "Short",
       "asset_class": "Crypto",
       "date": "2026-11-29T17:25:51Z",
-      "source": "tradingview",
-      "url": "https://www.tradingview.com/chart/BTCUSD/tFgFb1kG-Bitcoin-Examining-the-Bearish-Structure-at-a-Smaller-Degree/",
+      "source": "Playfair-History",
+      "url": "https://www.playfairapp.com/markets",
       "entry": null,
       "target": null,
       "stop": null
@@ -27,8 +27,8 @@
       "strategy": "Short",
       "asset_class": "Crypto",
       "date": "2026-11-29T16:51:53Z",
-      "source": "tradingview",
-      "url": "https://www.tradingview.com/chart/BTCUSD/7nEpFPO0-Bitcoin-Revisiting-the-Corrective-Structure/",
+      "source": "Playfair-History",
+      "url": "https://www.playfairapp.com/markets",
       "entry": null,
       "target": null,
       "stop": null
