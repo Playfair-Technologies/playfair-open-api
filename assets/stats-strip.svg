@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140">
 <rect width="880" height="140" rx="12" fill="#ffffff"/>
 <rect width="880" height="140" rx="12" fill="none" stroke="#e5e5e5"/>
-<text x="30" y="35" font-family="Georgia" font-size="21" font-weight="bold" fill="#111">2,167,985</text>
+<text x="30" y="35" font-family="Georgia" font-size="21" font-weight="bold" fill="#111">1B+</text>
 <text x="200" y="35" font-family="Arial" font-size="14" fill="#555">predictions classified</text>
 <rect x="470" y="22" width="0" height="12" rx="6" fill="#111"><animate attributeName="width" from="0" to="341" dur="1.6s" begin="0.0s" fill="freeze"/></rect><text x="30" y="73" font-family="Georgia" font-size="21" font-weight="bold" fill="#111">1,396,558</text>
 <text x="200" y="73" font-family="Arial" font-size="14" fill="#555">posts tracked</text>
