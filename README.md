@@ -32,11 +32,11 @@
 
 ---
 
-## 🤔 What is this?
+## 🤔 What the heck is this?
 
-People make market predictions everywhere — TV 📺, YouTube ▶️, Substack ✍️, X 🐦, TradingView 📊.
+People are constantly giving their opinion out online. Our frictionless reach is a hallmark of our generation. That means market predictions are everywhere — TV 📺, YouTube ▶️, Substack ✍️, X 🐦, TradingView 📊.
 
-Nobody keeps score. **Playfair does.** ✅
+Nobody keeps good track of how everyone is doing. **Playfair does.** ✅
 
 Every call is captured the moment it's made, priced against the tape, and scored — win, loss, no hiding. This repo opens that record to everyone: builders, researchers, traders, and the curious. 🔓
 
