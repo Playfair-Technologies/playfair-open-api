@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150">
+<rect width="880" height="150" rx="14" fill="#ffffff"/>
+<rect width="880" height="150" rx="14" fill="none" stroke="#e3e3e3" stroke-width="1.5"/>
+<text x="30" y="34" font-family="Georgia" font-size="17" font-weight="bold" fill="#111111" letter-spacing="2">HOW A PREDICTION BECOMES A RECORD</text>
+<rect x="24" y="52" width="192" height="74" rx="12" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<circle cx="50" cy="78" r="13" fill="#111111"/><text x="50" y="83" font-family="Arial" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="70" y="84" font-family="Georgia" font-size="16.5" font-weight="bold" fill="#111111">CAPTURED</text>
+<text x="40" y="110" font-family="Arial" font-size="12" fill="#666666">the moment it's made</text><line x1="220" y1="89" x2="236" y2="89" stroke="#1a9e54" stroke-width="3" stroke-dasharray="5 4">
+<animate attributeName="stroke-dashoffset" from="18" to="0" dur="0.6s" repeatCount="indefinite"/></line><rect x="240" y="52" width="192" height="74" rx="12" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<circle cx="266" cy="78" r="13" fill="#111111"/><text x="266" y="83" font-family="Arial" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="286" y="84" font-family="Georgia" font-size="16.5" font-weight="bold" fill="#111111">PRICED</text>
+<text x="256" y="110" font-family="Arial" font-size="12" fill="#666666">against the tape</text><line x1="436" y1="89" x2="452" y2="89" stroke="#1a9e54" stroke-width="3" stroke-dasharray="5 4">
+<animate attributeName="stroke-dashoffset" from="18" to="0" dur="0.6s" repeatCount="indefinite"/></line><rect x="456" y="52" width="192" height="74" rx="12" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<circle cx="482" cy="78" r="13" fill="#111111"/><text x="482" y="83" font-family="Arial" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="502" y="84" font-family="Georgia" font-size="16.5" font-weight="bold" fill="#111111">SCORED</text>
+<text x="472" y="110" font-family="Arial" font-size="12" fill="#666666">≥5% in a week = correct</text><line x1="652" y1="89" x2="668" y2="89" stroke="#1a9e54" stroke-width="3" stroke-dasharray="5 4">
+<animate attributeName="stroke-dashoffset" from="18" to="0" dur="0.6s" repeatCount="indefinite"/></line><rect x="672" y="52" width="192" height="74" rx="12" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<circle cx="698" cy="78" r="13" fill="#111111"/><text x="698" y="83" font-family="Arial" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="718" y="84" font-family="Georgia" font-size="16.5" font-weight="bold" fill="#111111">ON RECORD</text>
+<text x="688" y="110" font-family="Arial" font-size="12" fill="#666666">never edited, never hidden</text>
+</svg>

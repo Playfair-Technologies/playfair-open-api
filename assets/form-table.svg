@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="228" viewBox="0 0 880 228">
+<rect width="880" height="228" rx="14" fill="#ffffff"/>
+<rect width="880" height="228" rx="14" fill="none" stroke="#e3e3e3" stroke-width="1.5"/>
+<rect width="880" height="56" rx="14" fill="#111111"/>
+<rect y="28" width="880" height="28" fill="#111111"/>
+<text x="30" y="37" font-family="Georgia" font-size="18" font-weight="bold" fill="#ffffff" letter-spacing="3">PLAYFAIR</text>
+<text x="850" y="37" font-family="Arial" font-size="12" fill="#9fe8bb" text-anchor="end" letter-spacing="2">FORM TABLE — LIVE FEED</text>
+<text x="30" y="104" font-family="Georgia" font-size="17" font-weight="bold" fill="#111111">1. Quoth the Raven</text>
+<rect x="330" y="90" width="0" height="16" rx="8" fill="#1a9e54"><animate attributeName="width" from="0" to="312" dur="1.4s" begin="0.00s" fill="freeze"/></rect>
+<text x="656" y="104" font-family="Arial" font-size="15" font-weight="bold" fill="#111111">6 priced calls</text><text x="30" y="148" font-family="Georgia" font-size="17" font-weight="bold" fill="#111111">2. Metals and Miners</text>
+<rect x="330" y="134" width="0" height="16" rx="8" fill="#1a9e54"><animate attributeName="width" from="0" to="260" dur="1.4s" begin="0.25s" fill="freeze"/></rect>
+<text x="604" y="148" font-family="Arial" font-size="15" font-weight="bold" fill="#111111">5 priced calls</text><text x="30" y="192" font-family="Georgia" font-size="17" font-weight="bold" fill="#111111">3. Tom Lee</text>
+<rect x="330" y="178" width="0" height="16" rx="8" fill="#1a9e54"><animate attributeName="width" from="0" to="208" dur="1.4s" begin="0.50s" fill="freeze"/></rect>
+<text x="552" y="192" font-family="Arial" font-size="15" font-weight="bold" fill="#111111">4 priced calls</text>
+<text x="30" y="212" font-family="Arial" font-size="12" fill="#888888">Ranked by priced calls in the live public feed · one person, one record · source: Playfair History</text>
+</svg>
