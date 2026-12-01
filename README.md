@@ -15,6 +15,10 @@
 <p align="center"><strong>Every market call, scored. The verified prediction record — open to everyone.</strong> 🚀</p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/Playfair-Technologies/playfair-open-api/main/assets/typing-headline.svg" width="880" alt="Every call, scored.">
+</p>
+
+<p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License"></a>
   <a href="https://www.playfairapp.com/markets"><img src="https://img.shields.io/badge/status-live-brightgreen" alt="Status"></a>
   <a href="https://www.playfairapp.com/developers"><img src="https://img.shields.io/badge/try%20it-live%20playground-orange" alt="Playground"></a>
@@ -32,13 +36,17 @@
 
 ---
 
-## 🤔 What the heck is this?
+## 🤔 What is this?
 
-People are constantly giving their opinion out online. Our frictionless reach is a hallmark of our generation. That means market predictions are everywhere — TV 📺, YouTube ▶️, Substack ✍️, X 🐦, TradingView 📊.
+People make market predictions everywhere — TV 📺, YouTube ▶️, Substack ✍️, X 🐦, TradingView 📊.
 
-Nobody keeps good track of how everyone is doing. **Playfair does.** ✅
+Nobody keeps score. **Playfair does.** ✅
 
 Every call is captured the moment it's made, priced against the tape, and scored — win, loss, no hiding. This repo opens that record to everyone: builders, researchers, traders, and the curious. 🔓
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Playfair-Technologies/playfair-open-api/main/assets/flow-diagram.svg" width="880" alt="How a prediction becomes a record">
+</p>
 
 ## ⚡ Quickstart (30 seconds, no signup, no key)
 
@@ -70,6 +78,11 @@ Real response (trimmed — the live feed carries the full record):
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Playfair-Technologies/playfair-open-api/main/assets/stats-strip.svg" width="880" alt="Playfair record by the numbers">
+</p>
+
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Playfair-Technologies/playfair-open-api/main/assets/form-table.svg" width="880" alt="Form table — live feed">
 </p>
 
 ## 🎴 Live cards — one stock, every call, scored
