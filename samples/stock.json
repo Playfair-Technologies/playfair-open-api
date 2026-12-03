@@ -11,7 +11,7 @@
       "strategy": "Short",
       "date": "2026-11-29T17:25:51Z",
       "source": "Playfair-History",
-      "url": "https://www.playfairapp.com/markets",
+      "url": "https://www.playfairapp.com",
       "entry": null
     },
     {
@@ -21,7 +21,7 @@
       "strategy": "Short",
       "date": "2026-11-29T17:22:00Z",
       "source": "Playfair-History",
-      "url": "https://www.playfairapp.com/markets",
+      "url": "https://www.playfairapp.com",
       "entry": null
     },
     {
@@ -31,7 +31,7 @@
       "strategy": "Short",
       "date": "2026-11-29T16:51:53Z",
       "source": "Playfair-History",
-      "url": "https://www.playfairapp.com/markets",
+      "url": "https://www.playfairapp.com",
       "entry": null
     },
     {
@@ -41,7 +41,7 @@
       "strategy": "Short",
       "date": "2026-11-29T16:11:49Z",
       "source": "Playfair-History",
-      "url": "https://www.playfairapp.com/markets",
+      "url": "https://www.playfairapp.com",
       "entry": null
     }
   ]
