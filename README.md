@@ -38,7 +38,7 @@
 
 ## 🤔 What is this?
 
-People make market predictions everywhere — TV 📺, YouTube ▶️, Substack ✍️, X 🐦, TradingView 📊.
+People make market predictions everywhere  — TV📺, video🎥, newsletters✍️, social media🐦, charting platforms📊.
 
 Nobody keeps score. **Playfair does.** ✅
 
