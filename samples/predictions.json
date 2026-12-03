@@ -14,7 +14,7 @@
       "asset_class": "Crypto",
       "date": "2026-11-29T17:25:51Z",
       "source": "Playfair-History",
-      "url": "https://www.playfairapp.com/markets",
+      "url": "https://www.playfairapp.com",
       "entry": null,
       "target": null,
       "stop": null
@@ -28,7 +28,7 @@
       "asset_class": "Crypto",
       "date": "2026-11-29T16:51:53Z",
       "source": "Playfair-History",
-      "url": "https://www.playfairapp.com/markets",
+      "url": "https://www.playfairapp.com",
       "entry": null,
       "target": null,
       "stop": null
