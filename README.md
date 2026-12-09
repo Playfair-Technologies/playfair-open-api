@@ -157,7 +157,6 @@ Apache-2.0 — see [`LICENSE`](LICENSE). Use it, build on it, ship it. 🚢
 - 📊 [People Markets — the live record](https://www.playfairapp.com/markets)
 - 🛠️ [Playground](https://www.playfairapp.com/developers)
 - 📚 [Wiki](https://github.com/Playfair-Technologies/playfair-open-api/wiki)
-- 🗺️ [Data map — what's inside Playfair](https://playfairapp.com/markets/estate_map_public_20261129.html)
 
 ---
 
